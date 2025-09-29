@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: rgb(230, 244, 253);
+    }
+    .main{
+        display: flex;
+        height: auto;
+        width: auto;
+        
+    }
+    .page{
+        width: 700px;
+        height: 300px;
+        background-color: white;
+        margin: auto;
+        margin-top: 50px;
+        display: flex;
+        border-radius: 10px;
+        box-shadow: 0 0 10px gray;
+    }
+
+    .image > p {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        font-weight: bold;
+        font-size: 20px;
+        margin-left: 10px;
+    }
+    button{
+        background-color: #008CBA; 
+            color: white; 
+            border: none;
+            padding: 5px 10px; 
+            border-radius: 0;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+    }
+     .text{
+        margin-top: 70px;
+        margin-bottom: 50px;
+        margin-left: 10px;
+        margin-left: 10px;
+    }
+
+    .img1{
+        width: 200px; 
+        height: 200px;
+        border-radius: 5%; 
+        margin: 10px;
+    }
+
+   
+
+    @media (max-width: 865px) {
+        .page{
+            border-radius: 10px;
+            height: 900px;
+        }
+
+        .img1{
+            height: 600px;
+            width: 600px;
+        }
+
+        .image > p{
+            text-align: center;
+        }
+
+
+    }
+    
+</style>
+<body>
+    <div class="main">
+
+        <div class="page">
+
+            <div class="image">
+                <img src="https://i0.wp.com/digitalhealthskills.com/wp-content/uploads/2022/11/3da39-no-user-image-icon-27.png?fit=500%2C500&ssl=1" alt=""  class="img1">
+                <p> Your name</p>
+            </div>
+
+            <div class="text">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto dolorum totam corporis reiciendis labore aut, voluptatibus aperiam quis debitis autem?</p>
+                <button>Contact</button>
+                <button>Portfolio</button>
+            </div>
+
+
+        </div>
+
+    </div>
+</body>
+</html>

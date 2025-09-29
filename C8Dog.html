@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: repeat(3, 2fr);
+            grid-template-rows: repeat(3, 2fr);
+            column-gap: 10px;
+            row-gap: 20px;
+            height: 1000px;
+            width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+        .box{
+            height: 300px;
+            overflow: hidden;
+            border-radius: 20px;
+        }
+        .box img{
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Dog Gallery</h1>
+    <div class="container">
+        <div class="box" id="box1"> <img src="https://hips.hearstapps.com/hmg-prod/images/dog-puppy-on-garden-royalty-free-image-1586966191.jpg?crop=0.752xw:1.00xh;0.175xw,0&resize=1200:*" alt="" ></div>
+        <div class="box" id="box2"> <img src="https://images.pexels.com/photos/1108099/pexels-photo-1108099.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt=""></div>
+        <div class="box" id="box3"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Dog_Breeds.jpg/1024px-Dog_Breeds.jpg" alt=""></div>
+        <div class="box" id="box4"> <img src="https://www.nylabone.com/-/media/project/oneweb/nylabone/images/dog101/10-intelligent-dog-breeds/golden-retriever-tongue-out.jpg?h=430&w=710&hash=7FEB820D235A44B76B271060E03572C7" alt=""></div>
+        <div class="box" id="box5"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgrFcig4xAPwr7jkZwmtNjP2OCsWQba39Y9A&s" alt=""></div>
+        <div class="box" id="box6"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK5PlKJ2hBANoJ3A4gmzck60mqaSKIa5z6lA&s" alt=""></div>
+        <div class="box" id="box7"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU5TpUbrLGRFVFrspmtJ29Sk-di6tXEVYyeg&s" alt=""></div>
+        <div class="box" id="box8"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQowTrCBKntQ1rhhKCO0oKKO2oEc6Gi7N43Nw&s" alt=""></div>
+        <div class="box" id="box9"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuscSK3TcVAbQM8qf-dsar0vdKukYg8oO8HQ&s" alt=""></div>
+    </div>
+</body>
+</html>
